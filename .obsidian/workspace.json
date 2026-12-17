@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 385.5
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "dba236cd956ae0bc",
@@ -190,23 +191,30 @@
   },
   "active": "5ab6e43170f0fc5a",
   "lastOpenFiles": [
-    "study/아두이노/실습1_신호등.md",
-    "study/아두이노/기타 소자.md",
+    "study/아두이노/실습3_반응속도게임.md",
     "study/아두이노/아두이노정리_김유미.md",
-    "study/아두이노/images/포토다이오드_포토트랜지스터비교.png",
-    "study/아두이노/images/로봇제어프로젝트핀배치.png",
+    "study/아두이노/실습1_신호등.md",
+    "study/아두이노/images/image.png",
+    "study/아두이노/images/image-10.png",
+    "study/아두이노/LED_BUTTON_게임.md",
+    "study/아두이노/실습1_신호등.pdf",
+    "study/아두이노/t.py",
+    "study/아두이노/images/I2C3.png",
+    "study/아두이노/images/I2C2.png",
+    "study/아두이노/images/I2C1.png",
+    "study/아두이노/images/image-9.png",
+    "study/아두이노/images/image-8.png",
+    "study/아두이노/images/image-7.png",
+    "study/아두이노/images/image-6.png",
+    "study/아두이노/images/image-5.png",
+    "study/아두이노/기타 소자.md",
     "study/아두이노/실습2_I2C 통신으로 여러 장치 연결하기.md",
     "study/아두이노/7segment.md",
     "README.md",
     "study/머신러닝/01머신러닝_데이터셋.md",
     "study/머신러닝/scikit_learn_study01.md",
-    "study/아두이노/images/Pasted image 20261217053643.png",
     "ㅇㅇ.md",
-    "study/아두이노/images/Pasted image 20261217080637.png",
-    "study/아두이노/images/trafficRight.png",
-    "study/아두이노/images/timer0시간측정.png",
     "study/아두이노/images",
-    "study/아두이노",
-    "study/아두이노/images/Pasted image 20261217073344.png"
+    "study/아두이노"
   ]
 }
